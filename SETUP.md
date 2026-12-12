@@ -1,5 +1,7 @@
 # Set up Notion Connect with the Notion Connect Helper
 
+> The latest version of this guide is at **[qaemdev.com/guides/notion-connect-setup](https://qaemdev.com/guides/notion-connect-setup)**.
+
 Notion Connect puts your Notion databases, pages, quick capture and what's due on the XENEON EDGE. The widget gets its data through the Notion Connect Helper, a free app for Windows, which also holds your Notion sign-in. You install the helper, import the widget, then sign in to Notion in your browser and pick the pages and databases the widget may see.
 
 Widgets you imported before the helpers came out may still say **Qaem Hub** in their messages; they mean this helper.

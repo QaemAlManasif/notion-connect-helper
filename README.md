@@ -28,4 +28,8 @@ Settings > Apps > Installed apps > **Notion Connect Helper** > Uninstall. Its da
 
 ## Support
 
-[Setup guide](SETUP.md)
+- **Setup guide:** [qaemdev.com/guides/notion-connect-setup](https://qaemdev.com/guides/notion-connect-setup)
+- **Product page:** [qaemdev.com/products/notion-connect](https://qaemdev.com/products/notion-connect)
+- **Help:** [qaemdev.com/support](https://qaemdev.com/support)
+
+A copy of the setup guide is also in [SETUP.md](SETUP.md).
